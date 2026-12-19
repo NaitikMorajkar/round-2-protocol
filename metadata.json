@@ -1,0 +1,6 @@
+{
+  "name": "RideSync",
+  "description": "Smart community ride-pooling and transparent segment-based fare sharing for Mumbai commuters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,177 @@
+import { MumbaiLocation } from '../types';
+
+export const MUMBAI_LOCATIONS: MumbaiLocation[] = [
+  {
+    id: 'andheri-west',
+    name: 'Andheri West',
+    area: 'Western Suburbs',
+    lat: 19.1364,
+    lng: 72.8296,
+    landmark: 'Infiniti Mall & Metro Gate 1',
+  },
+  {
+    id: 'bandra-bkc',
+    name: 'Bandra Kurla Complex',
+    area: 'Central Business District',
+    lat: 19.0653,
+    lng: 72.8687,
+    landmark: 'Jio World Plaza Avenue',
+  },
+  {
+    id: 'dadar-west',
+    name: 'Dadar West',
+    area: 'Central Mumbai',
+    lat: 19.0178,
+    lng: 72.8432,
+    landmark: 'Shivaji Park Plaza',
+  },
+  {
+    id: 'lower-parel',
+    name: 'Lower Parel',
+    area: 'South-Central Mumbai',
+    lat: 18.9953,
+    lng: 72.8289,
+    landmark: 'One World Center',
+  },
+  {
+    id: 'worli-seaface',
+    name: 'Worli Sea Face',
+    area: 'South Mumbai',
+    lat: 19.0091,
+    lng: 72.8152,
+    landmark: 'Sea Link Toll Plaza North',
+  },
+  {
+    id: 'nariman-point',
+    name: 'Nariman Point',
+    area: 'South Mumbai',
+    lat: 18.9256,
+    lng: 72.8242,
+    landmark: 'Marine Drive Promenade',
+  },
+  {
+    id: 'powai',
+    name: 'Powai Hiranandani',
+    area: 'Eastern Suburbs',
+    lat: 19.1197,
+    lng: 72.9051,
+    landmark: 'Galleria Plaza',
+  },
+  {
+    id: 'vikhroli',
+    name: 'Vikhroli West',
+    area: 'Eastern Suburbs',
+    lat: 19.1136,
+    lng: 72.9278,
+    landmark: 'Godrej One Campus',
+  },
+  {
+    id: 'airport-t2',
+    name: 'CSMIA Airport T2',
+    area: 'Sahar, Andheri East',
+    lat: 19.0896,
+    lng: 72.8656,
+    landmark: 'Arrivals Level P4 Pickup',
+  },
+  {
+    id: 'goregaon-east',
+    name: 'Goregaon East',
+    area: 'Western Suburbs',
+    lat: 19.1663,
+    lng: 72.8526,
+    landmark: 'NESCO IT Park Gate 3',
+  },
+  {
+    id: 'bandra-west',
+    name: 'Bandra West',
+    area: 'Western Suburbs',
+    lat: 19.0596,
+    lng: 72.8295,
+    landmark: 'Linking Road Corner',
+  },
+  {
+    id: 'fort-csmt',
+    name: 'Fort / CSMT',
+    area: 'South Mumbai',
+    lat: 18.9398,
+    lng: 72.8355,
+    landmark: 'Flora Fountain Circle',
+  },
+];
+
+export function getLocationById(id: string): MumbaiLocation {
+  return MUMBAI_LOCATIONS.find((loc) => loc.id === id) || MUMBAI_LOCATIONS[0];
+}
+
+// Curated demo route corridors (clearly marked as demo fallback when OSRM is unavailable)
+export const DEMO_ROUTE_POLYLINES: Record<string, [number, number][]> = {
+  'andheri-west__lower-parel': [
+    [19.1364, 72.8296],
+    [19.1195, 72.8371],
+    [19.1008, 72.8424],
+    [19.0835, 72.8419],
+    [19.0653, 72.8458],
+    [19.0485, 72.8392],
+    [19.0312, 72.8355],
+    [19.0178, 72.8342],
+    [19.0055, 72.8305],
+    [18.9953, 72.8289],
+  ],
+  'powai__bandra-bkc': [
+    [19.1197, 72.9051],
+    [19.1121, 72.8935],
+    [19.1029, 72.8832],
+    [19.0928, 72.8749],
+    [19.0896, 72.8656],
+    [19.0772, 72.8669],
+    [19.0653, 72.8687],
+  ],
+  'goregaon-east__nariman-point': [
+    [19.1663, 72.8526],
+    [19.1462, 72.8495],
+    [19.1241, 72.8478],
+    [19.0982, 72.8448],
+    [19.0749, 72.8421],
+    [19.0545, 72.8315],
+    [19.0342, 72.8211],
+    [19.0091, 72.8152],
+    [18.9838, 72.8145],
+    [18.9585, 72.8184],
+    [18.9382, 72.8218],
+    [18.9256, 72.8242],
+  ],
+  'airport-t2__worli-seaface': [
+    [19.0896, 72.8656],
+    [19.0794, 72.8568],
+    [19.0681, 72.8475],
+    [19.0596, 72.8295],
+    [19.0442, 72.8178],
+    [19.0281, 72.8154],
+    [19.0091, 72.8152],
+  ],
+  'vikhroli__lower-parel': [
+    [19.1136, 72.9278],
+    [19.0972, 72.9124],
+    [19.0815, 72.8938],
+    [19.0653, 72.8687],
+    [19.0471, 72.8554],
+    [19.0285, 72.8461],
+    [19.0178, 72.8432],
+    [19.0061, 72.8351],
+    [18.9953, 72.8289],
+  ],
+  'bandra-west__fort-csmt': [
+    [19.0596, 72.8295],
+    [19.0442, 72.8221],
+    [19.0265, 72.8195],
+    [19.0091, 72.8152],
+    [18.9898, 72.8199],
+    [18.9695, 72.8261],
+    [18.9522, 72.8318],
+    [18.9398, 72.8355],
+  ],
+};
+
+export function getDemoRouteKey(pickupId: string, destId: string): string {
+  return `${pickupId}__${destId}`;
+}
